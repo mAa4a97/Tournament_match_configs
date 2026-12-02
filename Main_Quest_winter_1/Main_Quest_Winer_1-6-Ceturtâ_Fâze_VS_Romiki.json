@@ -1,0 +1,55 @@
+{
+  "matchid": 6,
+  "team1": {
+    "name": "Ceturt\u00e2 F\u00e2ze",
+    "players": {
+      "76561199134454936": "M1kinsh",
+      "76561199023921571": "JustMarkuss7",
+      "76561199093742285": "egberrt",
+      "76561199118025559": "Donzoo666",
+      "76561199015138465": "BAchus777",
+      "76561199212841291": "BuritoLV",
+      "76561199599145882": "eM1LS__"
+    }
+  },
+  "team2": {
+    "name": "Romiki",
+    "players": {
+      "76561199147057361": "Rudiskurmis",
+      "76561198722142189": "LyraRico",
+      "76561198354183408": "Kvadr\u0101tnieks",
+      "76561199183368754": "Flaming",
+      "76561199121566692": "Strazdpirdis",
+      "76561199090498364": "Jurg1s",
+      "76561199161497586": "Andza",
+      "76561199886586801": "Liepajniekz"
+    }
+  },
+  "num_maps": 1,
+  "maplist": [
+    "de_inferno"
+  ],
+  "map_sides": [
+    "knife"
+  ],
+  "spectators": {
+    "players": {
+      "76561198053473455": "[UC] SMM",
+      "76561199188776460": "[OBS] mAa4a",
+      "76561198367886994": "[TournOps] mAa4a",
+      "76561199062184217": "[OBS] elluzkaa",
+      "76561198421102481": "[ADMIN] fl1pzzy"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": "5",
+  "cvars": {
+    "mp_spec_swapplayersides": "1",
+    "hostname": "Main Quest Winter #1 | 6 | Ceturt\u00e2 F\u00e2ze vs Romiki",
+    "mp_friendlyfire": "1",
+    "tournament": "Main Quest Winter #1",
+    "stage": "Group Stage"
+  },
+  "tournament": "Main Quest Winter #1",
+  "stage": "Group Stage"
+}
